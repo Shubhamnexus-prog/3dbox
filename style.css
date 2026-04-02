@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial;
+    background: linear-gradient(135deg, #82a1af, #758185, #a2b1b7);
+}
+
+/* Center title */
+.title {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+}
+
+/* Center canvas */
+#canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
